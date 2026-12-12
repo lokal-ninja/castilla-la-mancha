@@ -1,6 +1,6 @@
 ---
-title: Molina de Aragon
+title: Molina de Aragón
 url: /molina-de-aragon/
-latitude: 40.845
-longitude: -1.892
+latitude: 40.842
+longitude: -1.886
 ---
